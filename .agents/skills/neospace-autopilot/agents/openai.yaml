@@ -1,0 +1,7 @@
+interface:
+  display_name: "Neospace Autopilot"
+  short_description: "Choisit le bon GPT-5.6 sans brûler le quota"
+  default_prompt: "Utilise $neospace-autopilot pour choisir le bon modèle et exécuter cette mission."
+
+policy:
+  allow_implicit_invocation: false
